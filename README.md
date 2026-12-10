@@ -1,2 +1,5 @@
-# causal-recourse
-Building upon Ustun et al. (2019)'s Actionable Recourse in Linear Classifiers, with an emphasis on impacts of causality on naive vs. causal-aware recourse.
+# Sign and Direction Matter:
+
+## Causal Dependence Between Features and Actionable Recourse
+
+As machine learning models are increasingly deployed in high-stakes contexts, explainability research has produced many approaches, including post hoc explanations, local linear approximations, and inverse classification. One recent approach is recourse: the ability of a person to obtain a desired outcome from a fixed classifier by changing actionable inputs (Ustun et al. 2019). However, existing methods typically treat features as independent, and recourse guarantees can fail when causal interactions between features are not modeled correctly (Karimi et al. 2021). In this paper, we study how the sign of dependence between features, and the assumed direction of causality, affect recourse feasibility and cost. We model dependence with a single causal parameter and sweep it, comparing recourse that ignores dependence, recourse that uses the correct causal direction, and recourse that assumes the wrong direction. We find that ignoring dependence overpays when it helps the person and fails when it works against them, while assuming the wrong direction fails in both cases. These results emphasize the importance of studying a dataset's feature dependencies and modeling them accurately in the recourse problem.
